@@ -3,9 +3,9 @@ title = "关于我"
 
 [profile]
 research_interests = [
-  "计算物理",
-  "数学原理",
-  "定理证明"
+  "色散方程",
+  "调和分析",
+  "离散图上的方程"
 ]
 
 [[sections]]

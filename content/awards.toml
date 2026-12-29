@@ -1,27 +1,35 @@
 type = "card"
 title = "Awards"
-description = "Honors and awards I have received."
+description = "Awards and Funding I have received."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
+title = "80th General Fund"
+subtitle = "China Postdoctoral Science Foundation"
+date = "2026-2028"
+content = "2026M803878"
+
+[[items]]
+title = "Outstanding Graduate of Shanghai"
+subtitle = "Shanghai Government"
+date = "2026"
+content = ""
+
+[[items]]
+title = "Joint Education Program"
+subtitle = "China Scholarship Council"
+date = "2024-2026"
+content = "Funded by CSC, I have been to Université Paris-Saclay as a joint educational PhD student for over one year, under the supervision of Prof. Nicolas Burq."
+
+[[items]]
+title = "Huawei Scholarship"
+subtitle = "Fudan University"
 date = "2025"
-content = "Description of the award."
+content = "The scholarship is funded by company."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2024"
-content = "Description of the award."
+title = "Outstanding graduate"
+subtitle = "Beijing Normal University"
+date = "2021"
+content = ""
 
-[[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2023"
-content = "Description of the award."
 
-[[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2022"
-content = "Description of the award."

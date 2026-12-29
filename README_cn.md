@@ -1,3 +1,5 @@
+本分支用于重建 Jiawei Cheng 的个人主页。[独立构建与恢复说明](REBUILD.md)
+
 <div align="center">
   <img src="./logo.png" alt="PRISM Logo" height="100"/>
 </div>

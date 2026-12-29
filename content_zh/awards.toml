@@ -1,27 +1,35 @@
 type = "card"
 title = "奖项"
-description = "我获得的荣誉与奖项。"
+description = "我获得的奖项与资助。"
 
 [[items]]
-title = "示例奖项"
-subtitle = "颁发机构"
+title = "第80批博后面上资助"
+subtitle = "中国博士后科学基金会"
+date = "2026-2028"
+content = "2026M803878"
+
+[[items]]
+title = "上海市优秀毕业生"
+subtitle = "上海市教育委员会"
+date = "2026"
+content = ""
+
+[[items]]
+title = "联合培养博士项目"
+subtitle = "国家留学基金委"
+date = "2024-2026"
+content = "我获得CSC资助前往法国巴黎萨克雷大学联合培养，合作导师为Nicolas Burq教授。"
+
+[[items]]
+title = "华为奖学金"
+subtitle = "复旦大学"
 date = "2025"
-content = "奖项说明。"
+content = "企业冠名奖学金。"
 
 [[items]]
-title = "示例奖项"
-subtitle = "颁发机构"
-date = "2024"
-content = "奖项说明。"
+title = "优秀毕业生"
+subtitle = "北京师范大学"
+date = "2021"
+content = ""
 
-[[items]]
-title = "示例奖项"
-subtitle = "颁发机构"
-date = "2023"
-content = "奖项说明。"
 
-[[items]]
-title = "示例奖项"
-subtitle = "颁发机构"
-date = "2022"
-content = "奖项说明。"

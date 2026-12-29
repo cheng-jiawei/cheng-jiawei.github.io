@@ -6,6 +6,7 @@ import { useMessages } from '@/lib/i18n/useMessages';
 export interface NewsItem {
     date: string;
     content: string;
+    bold?: boolean;
 }
 
 interface NewsProps {
@@ -28,7 +29,9 @@ export default function News({ items, title }: NewsProps) {
                 {items.map((item, index) => (
                     <div key={index} className="flex items-start space-x-3">
                         <span className="text-xs text-neutral-500 mt-1 w-16 flex-shrink-0">{item.date}</span>
-                        <p className="text-sm text-neutral-700">{item.content}</p>
+                        <p className="text-sm text-neutral-700">
+                            {item.bold ? <strong>{item.content}</strong> : item.content}
+                        </p>
                     </div>
                 ))}
             </div>

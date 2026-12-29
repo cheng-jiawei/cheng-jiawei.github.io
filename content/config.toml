@@ -1,29 +1,30 @@
 [site]
-title = "Jiale Liu"
-description = "PhD student at the University of Example."
+title = "Jiawei Cheng"
+description = "Post-doc at the AMSS."
+url = "https://cheng-jiawei.github.io"
 favicon = "/favicon.svg"
-last_updated = "November 18, 2025"
+last_updated = "December 29, 2026"
 
 [author]
-name = "Jiale Liu"
-title = "PhD Student"
-institution = "University of Example"
+name = "Jiawei Cheng"
+title = "Post-Doc"
+institution = "Academy of Mathematics and Systems Science"
 avatar = "/bio.jpg"
 
 [social]
 # Contact information (leave blank or delete to hide)
 
-email = "john.doe@example.com"
-location = "City, Country"
-location_url = "https://maps.google.com"
-location_details = [
-  "Room 123, Science Building,",
-  "University Avenue, City, Country"
-]
-google_scholar = "https://scholar.google.com"
-orcid = "https://orcid.org"
-github = "https://github.com"
-linkedin = "https://linkedin.com"
+email = "jiawei.cheng.1999@gmail.com"
+# location = "Beijing, China"
+# location_url = ""
+# location_details = [
+#  "Room 123, Science Building,",
+#  "University Avenue, City, Country"
+# ]
+google_scholar = "https://scholar.google.com/citations?user=4eQlFcIAAAAJ"
+orcid = "https://orcid.org/0009-0000-2338-0972"
+github = "https://mathscinet.ams.org/mathscinet/author?authorId=1488887"
+linkedin = "https://www.researchgate.net/profile/Jiawei-Cheng-7"
 
 [features]
 # Show a like button on the about page
@@ -72,11 +73,18 @@ type = "page"
 target = "awards"
 href = "/awards"
 
+# 注释掉
+# [[navigation]]
+#title = "Services"
+#type = "page"
+#target = "services"
+#href = "/services"
+
 [[navigation]]
-title = "Services"
+title = "Talks"
 type = "page"
-target = "services"
-href = "/services"
+target = "talks"
+href = "/talks"
 
 [[navigation]]
 title = "CV"
