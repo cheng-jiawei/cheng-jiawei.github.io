@@ -30,6 +30,7 @@ export interface SiteConfig {
   features: {
     enable_likes: boolean;
     enable_one_page_mode?: boolean;
+    interactions_api_url?: string;
   };
   navigation: Array<{
     title: string;
@@ -39,7 +40,7 @@ export interface SiteConfig {
   }>;
   sections?: Array<{
     id: string;
-    type: 'markdown' | 'publications' | 'list' | 'cards';
+    type: 'markdown' | 'publications' | 'list' | 'cards' | 'guestbook';
     source?: string;
     title?: string;
     filter?: string;
