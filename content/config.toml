@@ -33,6 +33,9 @@ enable_likes = true
 # Display all subpages on a single page
 enable_one_page_mode = false
 
+# Cloud Run backend URL for real-time like counter and private guestbook
+interactions_api_url = "https://cheng-jiawei.cloud.run"
+
 [i18n]
 enabled = true
 locales = ["zh", "en"]
